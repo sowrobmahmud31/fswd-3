@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNP - ল্যান্ডিং পেজ প্রজেক্ট</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bnp-red: #ED1C24;
+            --bnp-green: #006A4E;
+        }
+        .navbar { background-color: var(--bnp-green); }
+        .btn-primary { background-color: var(--bnp-red); border: none; }
+        .btn-primary:hover { background-color: #c41212; }
+        .hero-section { background: #f4f4f4; padding: 60px 0; }
+        .footer { background: #222; color: white; padding: 20px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">BNP BANGLADESH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">হোম</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">ইতিহাস</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#leadership">নেতৃত্ব</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">যোগাযোগ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mainSlider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="hero-section text-center">
+                    <h1 class="display-4 fw-bold">বাংলাদেশ জাতীয়তাবাদী দল - বিএনপি</h1>
+                    <p class="lead">গণতন্ত্রের অতন্দ্র প্রহরী</p>
+                    <button class="btn btn-primary btn-lg">আরও জানুন</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5" id="about">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-4">দলের মূল লক্ষ্য ও আদর্শ</h2>
+                <p>বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) বাংলাদেশী জাতীয়তাবাদ, বহুদলীয় গণতন্ত্র এবং ইসলামী মূল্যবোধের ভিত্তিতে একটি সমৃদ্ধ বাংলাদেশ গড়ার লক্ষ্যে কাজ করে। শহীদ রাষ্ট্রপতি জিয়াউর রহমান কর্তৃক প্রতিষ্ঠিত এই দল দেশের সার্বভৌমত্ব রক্ষায় আপসহীন।</p>
+                <ul class="list-unstyled">
+                    <li>✅ বহুদলীয় গণতন্ত্র পুনরুদ্ধার</li>
+                    <li>✅ অর্থনৈতিক মুক্তি ও সমৃদ্ধি</li>
+                    <li>✅ জাতীয় ঐক্য প্রতিষ্ঠা</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <img src="https://via.placeholder.com/500x300?text=BNP+Banner" class="img-fluid rounded shadow" alt="BNP">
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-light py-5" id="leadership">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">নেতৃত্ব</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">শহীদ রাষ্ট্রপতি জিয়াউর রহমান</h5>
+                            <p class="card-text text-muted">প্রতিষ্ঠাতা</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">বেগম খালেদা জিয়া</h5>
+                            <p class="card-text text-muted"> EX-চেয়ারপারসন</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">তারেক রহমান</h5>
+                            <p class="card-text text-muted">চেয়ারম্যান</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <p class="mb-0">© ২০২৬ বাংলাদেশ জাতীয়তাবাদী দল (BNP)। সর্বস্বত্ব সংরক্ষিত।</p>
+            <small>বুটস্ট্র্যাপ প্র্যাকটিস প্রজেক্ট</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <div class="container my-5 py-5 border-top" id="details">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">আমাদের লক্ষ্য ও উদ্দেশ্য</h2>
+        <div class="mx-auto" style="width: 80px; height: 4px; background: #006A4E;"></div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 border-0 bg-light p-4">
+                <h4 class="text-danger fw-bold">১৯ দফা কর্মসূচি</h4>
+                <p>দেশকে স্বনির্ভর ও উন্নত করতে শহীদ প্রেসিডেন্ট জিয়াউর রহমান ১৯ দফা কর্মসূচি ঘোষণা করেন, যা দলের মূল চালিকাশক্তি।</p>
+                <ul class="text-muted">
+                    <li>দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষা।</li>
+                    <li>কৃষি ও শিল্পের বৈপ্লবিক উন্নয়ন।</li>
+                    <li>দুর্নীতিমুক্ত সমাজ গঠন।</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 bg-light p-4">
+                <h4 class="text-success fw-bold">ভিশন ২০৩০</h4>
+                <p>সময়ের সাথে তাল মিলিয়ে রাষ্ট্র সংস্কার এবং ডিজিটাল থেকে স্মার্ট বাংলাদেশের রূপকল্প বাস্তবায়নে আমাদের পরিকল্পনা।</p>
+                <div class="progress mt-3" style="height: 10px;">
+                    <div class="progress-bar bg-success" style="width: 85%"></div>
+                </div>
+                <small class="mt-2 d-block">প্রগতিশীল সমাজ ও অর্থনৈতিক মুক্তি</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-12">
+            <h3 class="mb-4 text-center">গুরুত্বপূর্ণ মাইলফলক</h3>
+            <div class="accordion shadow-sm" id="historyAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                            ১ সেপ্টেম্বর ১৯৭৮: প্রতিষ্ঠা
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#historyAccordion">
+                        <div class="accordion-body">
+                            রমনা গ্রিন হাউসে এক সংবাদ সম্মেলনের মাধ্যমে শহীদ জিয়াউর রহমান এই দল ঘোষণা করেন।
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                            ১৯৯১: সংসদীয় গণতন্ত্রে প্রত্যাবর্তন
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#historyAccordion">
+                        <div class="accordion-body">
+                            বেগম খালেদা জিয়ার নেতৃত্বে বিএনপি দেশে সংসদীয় সরকার ব্যবস্থা প্রবর্তন করে।
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
